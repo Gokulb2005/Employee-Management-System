@@ -1,0 +1,37 @@
+.dialog-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(21, 32, 43, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 200;
+}
+
+.dialog-box {
+  background: var(--color-white);
+  border-radius: var(--radius-md);
+  padding: 1.6rem 1.8rem;
+  width: 360px;
+  box-shadow: 0 8px 24px rgba(21, 32, 43, 0.2);
+}
+
+.dialog-box h3 {
+  font-family: var(--font-display);
+  margin: 0 0 0.6rem;
+  font-size: 1.15rem;
+  color: var(--color-ink);
+}
+
+.dialog-box p {
+  margin: 0 0 1.4rem;
+  font-size: 0.9rem;
+  color: var(--color-slate);
+  line-height: 1.5;
+}
+
+.dialog-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.7rem;
+}

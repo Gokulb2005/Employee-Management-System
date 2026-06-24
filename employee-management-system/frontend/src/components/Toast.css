@@ -1,0 +1,33 @@
+.toast {
+  position: fixed;
+  bottom: 28px;
+  right: 28px;
+  padding: 0.8rem 1.2rem;
+  border-radius: var(--radius-md);
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: var(--color-white);
+  box-shadow: 0 6px 18px rgba(21, 32, 43, 0.25);
+  z-index: 300;
+  animation: toast-in 0.2s ease;
+  max-width: 320px;
+}
+
+.toast-success {
+  background: var(--color-success);
+}
+
+.toast-error {
+  background: var(--color-danger);
+}
+
+@keyframes toast-in {
+  from {
+    transform: translateY(8px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
